@@ -5,7 +5,7 @@ Team 95 has had an Nvidia Jetson TX1 for several years now. At first I think we 
 
 Well this (2023) pre-season and hopefully into 2023 season I wanted to get some sort of LiDAR and SLAM (Simultaneous Localization and Mapping) up and running on the robot. It brings several benefits, the biggest one being able to get a better guess on where you are on the field.
 
-This is what I have learned thus far using the Jetson TX1 as we haven't been able to get our hands on a new unit yet.
+This is what I have learned thus far using the Jetson TX1 as we haven't been able to get our hands on a new unit yet. There were several time in which I bricked the TX1 and needed to redo the following steps. If at all possible try and get a newer unit (Nano, TX2, etc...)
 
 ## Working with the Nvidia Jetson TX1
 
