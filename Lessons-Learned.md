@@ -60,3 +60,8 @@ https://www.youtube.com/watch?v=kVwG-Blz0zQ
 This is where the Jetson TX1 starts to lose. Jetpack install only supports up to Ubuntu 18.04 right now. There are ways to upgrade but it can be a pain and make the system unstable. Because we are limited to Ubuntu 18.04 we can only use ROS Melodic. In any real application on a robot we would want to use newer versions of ROS. 
 
 You can follow the steps here: http://wiki.ros.org/melodic/Installation
+
+### Starting a Simple Project
+
+Now that everything is setup, we can get started with a simple LiDAR mapping ROS package to test everything out!
+This video: https://www.youtube.com/watch?v=Qrtz0a7HaQ4 is simple to follow, short, and easy to understand.
