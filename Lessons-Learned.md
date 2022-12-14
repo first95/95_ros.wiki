@@ -1,5 +1,7 @@
 # Lessons Learned
 
+Have any questions? Reach out to Nick, programmernick@pm.me and I can see what I can do to help you get setup!
+
 ## How it all started
 Team 95 has had an Nvidia Jetson TX1 for several years now. At first I think we wanted to use it as a vision coprocessor but in the end we just used a RPi. So it was laying around collecting dust! Towards the end of the 2022 season I spoke with Team 88 about their implementation of LiDAR on their robot. Come to find out they had their robot entirely running on ROS (Robot Operating System) using LiDAR units and a Jetson.
 
@@ -65,3 +67,15 @@ You can follow the steps here: http://wiki.ros.org/melodic/Installation
 
 Now that everything is setup, we can get started with a simple LiDAR mapping ROS package to test everything out!
 This video: https://www.youtube.com/watch?v=Qrtz0a7HaQ4 is simple to follow, short, and easy to understand.
+
+Following the above you can get a really cool project that outputs a map of the area around the LiDAR:
+![image](https://user-images.githubusercontent.com/32582432/207503539-0277e4ec-3e4d-4aef-9bc9-bc82c22f0e1f.png)
+
+## Working on WSL2
+
+You can also use ROS on WSL2 as well! 
+A few things to follow:
+1. Make sure to install Ubuntu 20.04 not Ubuntu 22
+2. Use the same USBIPD and USBIP to send the LiDAR unit to WSL
+
+
