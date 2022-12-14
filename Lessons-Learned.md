@@ -1,5 +1,3 @@
-# Lessons Learned
-
 Have any questions? Reach out to Nick, programmernick@pm.me and I can see what I can do to help you get setup!
 
 ## How it all started
